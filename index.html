@@ -76,8 +76,16 @@
             </div>
           </dl>
         </div>
-        <figure class="hero-photo arch">
-          <img src="images/hero.jpg" alt="Dioptrijske naočare sa okvirom od kornjačevine na svijetloj podlozi" width="1400" height="933">
+        <figure class="hero-photo plaque">
+          <svg class="plaque-svg" viewBox="0 0 500 540" role="img" aria-label="Naočare na drvenom stolu u toplom zlatnom svjetlu">
+            <defs>
+              <clipPath id="heroPlaque" clipPathUnits="userSpaceOnUse">
+                <path d="M34 0 H466 A34 34 0 0 0 500 34 V506 A34 34 0 0 0 466 540 H34 A34 34 0 0 0 0 506 V34 A34 34 0 0 0 34 0 Z"/>
+              </clipPath>
+            </defs>
+            <image href="images/hero.jpg" x="0" y="0" width="500" height="540" preserveAspectRatio="xMidYMid slice" clip-path="url(#heroPlaque)"/>
+            <path class="plaque-stroke" d="M34 0 H466 A34 34 0 0 0 500 34 V506 A34 34 0 0 0 466 540 H34 A34 34 0 0 0 0 506 V34 A34 34 0 0 0 34 0 Z" fill="none" stroke="#A68246" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+          </svg>
         </figure>
       </div>
     </section>

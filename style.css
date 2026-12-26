@@ -245,11 +245,23 @@ h1 em { font-style: italic; color: var(--gold); font-weight: 500; }
   display: block;
 }
 .hero-photo {
-  min-height: 620px;
-  height: 100%;
+  min-height: 0;
+  height: auto;
+  align-self: center;
+  width: 100%;
 }
-.arch {
-  border-radius: 280px 280px 0 0;
+.plaque {
+  margin: 0;
+  background: transparent;
+  overflow: visible;
+  line-height: 0;
+}
+.plaque-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 500 / 540;
+  overflow: visible;
 }
 
 .brands {
@@ -510,8 +522,10 @@ h3 { font-size: 42px; line-height: 1; }
     gap: 28px;
   }
   .hero-grid { min-height: 0; }
-  .hero-photo { min-height: 0; height: 420px; }
-  .arch { border-radius: 180px 180px 0 0; }
+  .hero-photo {
+    width: min(100%, 420px);
+    margin-inline: auto;
+  }
   .split-reverse .photo { order: 0; }
   .split .photo, .split-reverse .photo { min-height: 0; height: 340px; }
   .split-copy, .split-reverse .split-copy { padding: 8px 0 28px; }
